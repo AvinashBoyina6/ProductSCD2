@@ -7,6 +7,7 @@ import etl
 import deequ_checks
 import writer
 
+# main file for the Product Dimension SCD2 pipeline. This orchestrates the ETL process:
 def main():
     project = "project-62f0cdbc-3a85-4bd1-9cf"
     dataset = "product_dwh"
